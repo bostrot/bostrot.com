@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Privacy policy for Papervault, a local-first document archive: no account with us, no advertising.">
+    <meta name="author" content="Eric Trenkel">
+    <title>Papervault — Privacy Policy</title>
+    <link rel="shortcut icon" type="image/svg+xml" href="../../favicon.svg" />
+    <style>
+        :root {
+            --ink: #16161d;
+            --muted: #5a5a6a;
+            --bg: #ffffff;
+            --card: #f7f7fb;
+            --line: #e4e4ee;
+            --brand:#162454;
+            --brand-2: #3B82F6;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --ink: #ececf2;
+                --muted: #a0a0b4;
+                --bg: #101014;
+                --card: #17171e;
+                --line: #26262f;
+                --brand: #3B82F6;
+                --brand-2: #7EA9F5;
+            }
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--ink);
+            font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        header {
+            background: linear-gradient(120deg, var(--brand), var(--brand-2));
+            color: #fff;
+            padding: 56px 24px 48px;
+        }
+
+        .wrap {
+            max-width: 760px;
+            margin: 0 auto;
+        }
+
+        header h1 {
+            margin: 0 0 6px;
+            font-size: 2.1rem;
+            letter-spacing: -0.02em;
+        }
+
+        header p {
+            margin: 0;
+            opacity: 0.9;
+        }
+
+        main {
+            padding: 40px 24px 72px;
+        }
+
+        h2 {
+            margin: 40px 0 12px;
+            font-size: 1.25rem;
+            letter-spacing: -0.01em;
+        }
+
+        h2:first-child {
+            margin-top: 0;
+        }
+
+        p,
+        ul {
+            margin: 0 0 16px;
+        }
+
+        ul {
+            padding-left: 22px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .lede {
+            background: var(--card);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 20px 22px;
+            margin-bottom: 8px;
+        }
+
+        a {
+            color: var(--brand);
+        }
+
+        footer {
+            border-top: 1px solid var(--line);
+            color: var(--muted);
+            font-size: 0.9rem;
+            padding: 24px;
+        }
+
+        footer .wrap {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            justify-content: space-between;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="wrap">
+            <h1>Papervault — Privacy Policy</h1>
+            <p>Effective 30 December 2026</p>
+        </div>
+    </header>
+
+    <main>
+        <div class="wrap">
+            <div class="lede">
+                <p><strong>Papervault is a document archive that lives on your device. It is built so that the
+                        developer of Papervault <em>cannot</em> see your documents.</strong> There is no
+                    Papervault cloud and no account with us. The app talks to storage and servers you set up, and
+                    to services you switch on. It downloads its AI models only when you choose them. There is one
+                    exception: on Android, iPhone and iPad, Google's ML Kit reads text and codes. It works on your
+                    device and does not send your papers to Google, but it sends Google technical data, such as
+                    the device model, the app version, an ID for the installation, and how it is used.</p>
+            </div>
+
+            <h2>What Papervault collects</h2>
+            <p>The app has no advertising. Google's ML Kit, described above, sends technical data to Google.</p>
+            <p><strong>If you agree, the app counts that it was opened</strong>: without a name, without a
+                lasting ID, only with a value that changes every day. It asks once and sends nothing before
+                you answer. Closing the question is a no. Sent at most once a day by the clock of the
+                device: that the app was opened, the app version, and the system with its main version
+                number, such as "Android 16". We also see roughly where it comes from: country and city.
+                Nothing else: no lasting ID, no device model, no language, and nothing about your papers,
+                people, storage or servers. It goes to our own server, analytics.bostrot.com. We use
+                Plausible, a privacy-friendly analytics tool, and run it there ourselves; the server is
+                reached through Cloudflare. Your IP address is seen by both for the request, as with every
+                connection. Plausible works out the country, region and city from it and saves these, not
+                the address. To count devices, it also builds a value on the server from the address and the
+                name of the app, together with a random number that changes every day, so the value changes
+                every day too. Plausible keeps each single event with its time, the app version, the system,
+                the country, region and city, and that value, but not your IP address, for as long as the
+                statistics are useful to us. We look only at totals. Legal basis: your consent, Art. 6(1)(a)
+                GDPR. You can take it back at any time: switch it off under Settings → Privacy, and from
+                then on nothing is sent. If you set up a new device from a backup, a no goes along. On
+                phones, tablets and Macs a yes does not count there: the app asks again. On Windows and
+                Linux a yes can go along in the backup; then the new device is counted too, until you switch
+                it off there.</p>
+
+            <h2>Where your data lives</h2>
+            <p>Your documents, the text recognised from them, and everything derived from them — the search
+                index, the embeddings, the filing suggestions — are stored on your device. Text recognition,
+                search and the on-device AI models all run locally.</p>
+
+            <h2>What leaves your device if you set it up</h2>
+            <ul>
+                <li><strong>Sync to storage you own.</strong> If you connect a backend — Proton Drive, S3,
+                    WebDAV, SFTP, Google Drive, OneDrive, Dropbox or a plain folder — your documents replicate
+                    to that storage under your own account. With vault encryption enabled they are encrypted
+                    before upload, so the provider stores files it cannot read or name. That provider's privacy
+                    practices are its operator's.</li>
+                <li><strong>An AI endpoint you choose.</strong> The assistant runs on-device by default. If you
+                    configure a remote OpenAI-compatible endpoint instead, the document text you ask about is
+                    sent to that endpoint — which, again, you chose and control.</li>
+                <li><strong>Model downloads.</strong> On-device AI models are fetched from public model
+                    repositories when you install them. Nothing about you or your documents is sent with the
+                    download.</li>
+                <li><strong>Paperless-ngx import.</strong> If you import an existing archive, the app only
+                    reads from the server you point it at. If you ask it to keep fetching, it looks for new papers
+                    there by itself, on phones also while the app is closed.</li>
+                <li><strong>Papervault Web.</strong> If you switch it on, a browser on a computer in the same
+                    network can show your papers, add new ones and change their title, date and folders. You allow
+                    each browser by tapping a number in the app. Your papers travel directly between the two and are
+                    encrypted; nothing goes over the internet or to us. The page itself comes over plain http, so
+                    use it only in a network you trust. The browser keeps its pairing, but no papers, pictures or
+                    titles, except files you download. Papers you locked are not shown. It switches itself off after
+                    15 minutes without use, and you can disconnect a browser at any time.</li>
+                <li><strong>Sending to Paperless-ngx.</strong> If you switch it on, the app sends your papers to
+                    the server you enter, with their titles, dates, tags, senders, types and archive numbers.
+                    Whoever runs that server can read them. The app first shows how many papers would go and waits
+                    for your yes; after that, new papers follow by themselves. Papers you locked, and papers that
+                    are not for everybody in your vault, stay here. Two cases remain. If you use several devices, a
+                    paper you locked on another device can still be sent until both have synced, or if the other one
+                    has an older version of the app. And a copy you made with an earlier version of the app can be
+                    sent although its original is locked.</li>
+                <li><strong>The name of your Paperless account.</strong> If you switch on sending papers or
+                    keeping details the same, the app asks your Paperless-ngx server for the name of your
+                    account there, so that a new token of the same account does not need another yes. The
+                    name stays on your device.</li>
+                <li><strong>Browser access by link (computers only).</strong> If you also switch on a public
+                    address for it, your papers travel through Cloudflare's servers while it is open.</li>
+            </ul>
+            <p>Each of these is off until you turn it on.</p>
+
+            <h2>Permissions the app asks for</h2>
+            <ul>
+                <li><strong>Camera</strong> — scanning documents. The images go into your archive and nowhere
+                    else.</li>
+                <li><strong>Notifications</strong> — reminders you set, and the status of background work.</li>
+                <li><strong>Biometrics</strong> — unlocking the app. Handled by your operating system; the app
+                    never sees your fingerprint or face data.</li>
+            </ul>
+
+            <h2>Children</h2>
+            <p>Papervault is a general-purpose filing tool, not directed at children.</p>
+
+            <h2>Your rights</h2>
+            <p>Everything is on your device or in storage you control, so access, export and deletion are
+                directly in your hands: export any document at any time, or delete the app and its data. There
+                is no copy held by us to request, correct or erase.</p>
+
+            <h2>Changes to this policy</h2>
+            <p>If this policy changes, the revised version appears on this page with a new effective date.</p>
+
+            <h2>Contact</h2>
+            <p>Questions, or anything this policy should answer and does not:
+                <a href="mailto:eric@bostrot.com">eric@bostrot.com</a>.</p>
+        </div>
+    </main>
+
+    <footer>
+        <div class="wrap"><a href="https://erictrenkel.com/">erictrenkel.com</a> · <a
+                href="mailto:eric@bostrot.com">Support</a></div>
+    </footer>
+</body>
+
+</html>
